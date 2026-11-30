@@ -117,7 +117,7 @@ URL", and paste the venue calendar URL.
 
 ## Supported Venues
 
-There are currently 523 supported venues. Each venue's id is listed below,
+There are currently 522 supported venues. Each venue's id is listed below,
 linked to its calendar feed.
 
 | Venue                                            | Calendar File                                                                                                                                                        |
@@ -381,7 +381,6 @@ linked to its calendar feed.
 | not/nowhere                                      | [`not-nowhere.org`](https://clusterflick.com/datasets/calendars/not-nowhere.org.ics)                                                                                 |
 | Nunhead Cemetery                                 | [`fonc.org.uk`](https://clusterflick.com/datasets/calendars/fonc.org.uk.ics)                                                                                         |
 | Nunhead Library                                  | [`southwark.gov.uk-nunhead-library`](https://clusterflick.com/datasets/calendars/southwark.gov.uk-nunhead-library.ics)                                               |
-| ODEON Beckenham                                  | [`odeon.co.uk-beckenham`](https://clusterflick.com/datasets/calendars/odeon.co.uk-beckenham.ics)                                                                     |
 | ODEON Greenwich                                  | [`odeon.co.uk-greenwich`](https://clusterflick.com/datasets/calendars/odeon.co.uk-greenwich.ics)                                                                     |
 | ODEON Kingston                                   | [`odeon.co.uk-kingston`](https://clusterflick.com/datasets/calendars/odeon.co.uk-kingston.ics)                                                                       |
 | ODEON Luxe & Dine Islington                      | [`odeon.co.uk-islington`](https://clusterflick.com/datasets/calendars/odeon.co.uk-islington.ics)                                                                     |
