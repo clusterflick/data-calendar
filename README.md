@@ -117,11 +117,12 @@ URL", and paste the venue calendar URL.
 
 ## Supported Venues
 
-There are currently 523 supported venues. Each venue's id is listed below,
+There are currently 534 supported venues. Each venue's id is listed below,
 linked to its calendar feed.
 
 | Venue                                            | Calendar File                                                                                                                                                        |
 | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 180 Studios                                      | [`180studios.com`](https://clusterflick.com/datasets/calendars/180studios.com.ics)                                                                                   |
 | 229                                              | [`229.london`](https://clusterflick.com/datasets/calendars/229.london.ics)                                                                                           |
 | 33's The Old Grocery Store                       | [`thirtythrees.co.uk`](https://clusterflick.com/datasets/calendars/thirtythrees.co.uk.ics)                                                                           |
 | A House for Artists                              | [`instagram.com-ahouseforartists`](https://clusterflick.com/datasets/calendars/instagram.com-ahouseforartists.ics)                                                   |
@@ -147,6 +148,7 @@ linked to its calendar feed.
 | Beer Merchants Tap                               | [`beermerchantstap.com`](https://clusterflick.com/datasets/calendars/beermerchantstap.com.ics)                                                                       |
 | Bernie Grant Arts Centre                         | [`berniegrantcentre.co.uk`](https://clusterflick.com/datasets/calendars/berniegrantcentre.co.uk.ics)                                                                 |
 | Bethnal Green Nature Reserve                     | [`bethnalgreennaturereserve.org`](https://clusterflick.com/datasets/calendars/bethnalgreennaturereserve.org.ics)                                                     |
+| Bethnal Green Working Men's Club                 | [`workersplaytime.net`](https://clusterflick.com/datasets/calendars/workersplaytime.net.ics)                                                                         |
 | Better Space                                     | [`betterspace.london`](https://clusterflick.com/datasets/calendars/betterspace.london.ics)                                                                           |
 | BFI IMAX                                         | [`bfi.org.uk-imax`](https://clusterflick.com/datasets/calendars/bfi.org.uk-imax.ics)                                                                                 |
 | BFI Southbank                                    | [`bfi.org.uk-southbank`](https://clusterflick.com/datasets/calendars/bfi.org.uk-southbank.ics)                                                                       |
@@ -184,6 +186,7 @@ linked to its calendar feed.
 | Centre 151                                       | [`centre151.com`](https://clusterflick.com/datasets/calendars/centre151.com.ics)                                                                                     |
 | Chadwell Heath Community Centre                  | [`chcc.org.uk`](https://clusterflick.com/datasets/calendars/chcc.org.uk.ics)                                                                                         |
 | Chats Palace                                     | [`chatspalace.com`](https://clusterflick.com/datasets/calendars/chatspalace.com.ics)                                                                                 |
+| Chelsea College of Arts                          | [`arts.ac.uk-chelsea-college-of-arts`](https://clusterflick.com/datasets/calendars/arts.ac.uk-chelsea-college-of-arts.ics)                                           |
 | Chestnuts Community Centre                       | [`bridgerenewaltrust.org.uk-chestnuts-community-centre`](https://clusterflick.com/datasets/calendars/bridgerenewaltrust.org.uk-chestnuts-community-centre.ics)       |
 | Christ Church Peckham                            | [`christchurchpeckham.org`](https://clusterflick.com/datasets/calendars/christchurchpeckham.org.ics)                                                                 |
 | Christ Church Spitalfields                       | [`spitalfields.church`](https://clusterflick.com/datasets/calendars/spitalfields.church.ics)                                                                         |
@@ -299,6 +302,7 @@ linked to its calendar feed.
 | Hausu                                            | [`hausulondon.co.uk`](https://clusterflick.com/datasets/calendars/hausulondon.co.uk.ics)                                                                             |
 | Heathcote & Star                                 | [`heathcoteandstar.co.uk`](https://clusterflick.com/datasets/calendars/heathcoteandstar.co.uk.ics)                                                                   |
 | Heston Park                                      | [`hounslow.gov.uk-heston-park`](https://clusterflick.com/datasets/calendars/hounslow.gov.uk-heston-park.ics)                                                         |
+| Highgate Literary & Scientific Institution       | [`hlsi.org.uk`](https://clusterflick.com/datasets/calendars/hlsi.org.uk.ics)                                                                                         |
 | Hillside Gardens Park                            | [`hillsidegardenspark.co.uk`](https://clusterflick.com/datasets/calendars/hillsidegardenspark.co.uk.ics)                                                             |
 | HKUK Kingston Community Centre                   | [`hk.uk`](https://clusterflick.com/datasets/calendars/hk.uk.ics)                                                                                                     |
 | Hornsey Library                                  | [`haringey.gov.uk-hornsey-library`](https://clusterflick.com/datasets/calendars/haringey.gov.uk-hornsey-library.ics)                                                 |
@@ -313,6 +317,7 @@ linked to its calendar feed.
 | Instituto Cervantes                              | [`londres.cervantes.es`](https://clusterflick.com/datasets/calendars/londres.cervantes.es.ics)                                                                       |
 | Irish Cultural Centre                            | [`irishculturalcentre.co.uk`](https://clusterflick.com/datasets/calendars/irishculturalcentre.co.uk.ics)                                                             |
 | Islington Museum                                 | [`islington.gov.uk-islington-museum`](https://clusterflick.com/datasets/calendars/islington.gov.uk-islington-museum.ics)                                             |
+| Italian Cultural Institute                       | [`iiclondra.esteri.it`](https://clusterflick.com/datasets/calendars/iiclondra.esteri.it.ics)                                                                         |
 | Japan House London                               | [`japanhouselondon.uk`](https://clusterflick.com/datasets/calendars/japanhouselondon.uk.ics)                                                                         |
 | Joe Allen                                        | [`joeallen.co.uk`](https://clusterflick.com/datasets/calendars/joeallen.co.uk.ics)                                                                                   |
 | JOIA                                             | [`artotel.com-battersea-power-station`](https://clusterflick.com/datasets/calendars/artotel.com-battersea-power-station.ics)                                         |
@@ -332,6 +337,7 @@ linked to its calendar feed.
 | Kurdish Community Centre                         | [`facebook.com-kurdishcommunitycentre`](https://clusterflick.com/datasets/calendars/facebook.com-kurdishcommunitycentre.ics)                                         |
 | La Camionera                                     | [`lacamionera.com`](https://clusterflick.com/datasets/calendars/lacamionera.com.ics)                                                                                 |
 | Ladbroke Hall                                    | [`ladbrokehall.com`](https://clusterflick.com/datasets/calendars/ladbrokehall.com.ics)                                                                               |
+| Lakeside Centre                                  | [`bowarts.org-lakeside-centre`](https://clusterflick.com/datasets/calendars/bowarts.org-lakeside-centre.ics)                                                         |
 | Langley Park FILMBOX                             | [`langleyfilmbox.com`](https://clusterflick.com/datasets/calendars/langleyfilmbox.com.ics)                                                                           |
 | Langthorne Park                                  | [`walthamforest.gov.uk-langthorne-park`](https://clusterflick.com/datasets/calendars/walthamforest.gov.uk-langthorne-park.ics)                                       |
 | Lanzarote Works                                  | [`lanzaroteworks.com`](https://clusterflick.com/datasets/calendars/lanzaroteworks.com.ics)                                                                           |
@@ -356,6 +362,7 @@ linked to its calendar feed.
 | Lyric Square                                     | [`lbhf.gov.uk-lyric-square`](https://clusterflick.com/datasets/calendars/lbhf.gov.uk-lyric-square.ics)                                                               |
 | Maida Vale Library                               | [`westminster.gov.uk-maida-vale-library`](https://clusterflick.com/datasets/calendars/westminster.gov.uk-maida-vale-library.ics)                                     |
 | Marcus Garvey Library                            | [`haringey.gov.uk-marcus-garvey-library`](https://clusterflick.com/datasets/calendars/haringey.gov.uk-marcus-garvey-library.ics)                                     |
+| Margery Street Community Hall                    | [`margerystreetcommunityhall.com`](https://clusterflick.com/datasets/calendars/margerystreetcommunityhall.com.ics)                                                   |
 | Mason & Fifth                                    | [`mason-fifth.com-westbourne-park`](https://clusterflick.com/datasets/calendars/mason-fifth.com-westbourne-park.ics)                                                 |
 | May Fair Theatre                                 | [`themayfairhotel.co.uk`](https://clusterflick.com/datasets/calendars/themayfairhotel.co.uk.ics)                                                                     |
 | MayDay Rooms                                     | [`maydayrooms.org`](https://clusterflick.com/datasets/calendars/maydayrooms.org.ics)                                                                                 |
@@ -430,6 +437,7 @@ linked to its calendar feed.
 | Prince of Peckham                                | [`princeofpeckham.co.uk`](https://clusterflick.com/datasets/calendars/princeofpeckham.co.uk.ics)                                                                     |
 | Proposition Bethnal Green                        | [`propositionstudios.com`](https://clusterflick.com/datasets/calendars/propositionstudios.com.ics)                                                                   |
 | RAF Museum                                       | [`rafmuseum.org.uk-london`](https://clusterflick.com/datasets/calendars/rafmuseum.org.uk-london.ics)                                                                 |
+| Raleigh Chapel                                   | [`raleighchapel.org`](https://clusterflick.com/datasets/calendars/raleighchapel.org.ics)                                                                             |
 | Raynes Park Community Church                     | [`salvationarmy.org.uk-raynes-park`](https://clusterflick.com/datasets/calendars/salvationarmy.org.uk-raynes-park.ics)                                               |
 | RCA Battersea                                    | [`rca.ac.uk-battersea`](https://clusterflick.com/datasets/calendars/rca.ac.uk-battersea.ics)                                                                         |
 | RCA Kensington                                   | [`rca.ac.uk-kensington`](https://clusterflick.com/datasets/calendars/rca.ac.uk-kensington.ics)                                                                       |
@@ -463,6 +471,7 @@ linked to its calendar feed.
 | Signature Brewery                                | [`signaturebrew.co.uk-blackhorseroad`](https://clusterflick.com/datasets/calendars/signaturebrew.co.uk-blackhorseroad.ics)                                           |
 | Siobhan Davies Studios                           | [`siobhandavies.com`](https://clusterflick.com/datasets/calendars/siobhandavies.com.ics)                                                                             |
 | SOAS University of London                        | [`soas.ac.uk`](https://clusterflick.com/datasets/calendars/soas.ac.uk.ics)                                                                                           |
+| Somerset House                                   | [`somersethouse.org.uk`](https://clusterflick.com/datasets/calendars/somersethouse.org.uk.ics)                                                                       |
 | South London Gallery                             | [`southlondongallery.org`](https://clusterflick.com/datasets/calendars/southlondongallery.org.ics)                                                                   |
 | Southbank Centre                                 | [`southbankcentre.co.uk`](https://clusterflick.com/datasets/calendars/southbankcentre.co.uk.ics)                                                                     |
 | Spanners                                         | [`spanners.club`](https://clusterflick.com/datasets/calendars/spanners.club.ics)                                                                                     |
@@ -471,6 +480,7 @@ linked to its calendar feed.
 | St Gabriel's Church Aldersbrook                  | [`stgabrielsaldersbrook.org.uk`](https://clusterflick.com/datasets/calendars/stgabrielsaldersbrook.org.uk.ics)                                                       |
 | St George's Garrison Church                      | [`stgeorgeswoolwich.org`](https://clusterflick.com/datasets/calendars/stgeorgeswoolwich.org.ics)                                                                     |
 | St John the Evangelist, Shirley                  | [`stjohnsshirley.org.uk`](https://clusterflick.com/datasets/calendars/stjohnsshirley.org.uk.ics)                                                                     |
+| St John's Leytonstone                            | [`stjohnsleytonstone.church`](https://clusterflick.com/datasets/calendars/stjohnsleytonstone.church.ics)                                                             |
 | St John's Waterloo                               | [`stjohnswaterloo.org`](https://clusterflick.com/datasets/calendars/stjohnswaterloo.org.ics)                                                                         |
 | St Lawrence Jewry                                | [`stlawrencejewry.org.uk`](https://clusterflick.com/datasets/calendars/stlawrencejewry.org.uk.ics)                                                                   |
 | St Leonard's Church Hall                         | [`stleonard-streatham.org.uk`](https://clusterflick.com/datasets/calendars/stleonard-streatham.org.uk.ics)                                                           |
@@ -509,6 +519,7 @@ linked to its calendar feed.
 | The British Home                                 | [`britishhome.org.uk`](https://clusterflick.com/datasets/calendars/britishhome.org.uk.ics)                                                                           |
 | The Brookmill                                    | [`thebrookmill.co.uk`](https://clusterflick.com/datasets/calendars/thebrookmill.co.uk.ics)                                                                           |
 | The Cabbage Patch                                | [`cabbagepatch.co.uk`](https://clusterflick.com/datasets/calendars/cabbagepatch.co.uk.ics)                                                                           |
+| The Calder Bookshop & Theatre                    | [`calderbookshop.com`](https://clusterflick.com/datasets/calendars/calderbookshop.com.ics)                                                                           |
 | The Carpet Shop                                  | [`linktr.ee-thecarpetshoppeckham`](https://clusterflick.com/datasets/calendars/linktr.ee-thecarpetshoppeckham.ics)                                                   |
 | The Castle Cinema                                | [`thecastlecinema.com`](https://clusterflick.com/datasets/calendars/thecastlecinema.com.ics)                                                                         |
 | The Castle Sidcup                                | [`castlesidcup.com`](https://clusterflick.com/datasets/calendars/castlesidcup.com.ics)                                                                               |
