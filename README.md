@@ -117,7 +117,7 @@ URL", and paste the venue calendar URL.
 
 ## Supported Venues
 
-There are currently 534 supported venues. Each venue's id is listed below,
+There are currently 538 supported venues. Each venue's id is listed below,
 linked to its calendar feed.
 
 | Venue                                            | Calendar File                                                                                                                                                        |
@@ -302,9 +302,11 @@ linked to its calendar feed.
 | Hausu                                            | [`hausulondon.co.uk`](https://clusterflick.com/datasets/calendars/hausulondon.co.uk.ics)                                                                             |
 | Heathcote & Star                                 | [`heathcoteandstar.co.uk`](https://clusterflick.com/datasets/calendars/heathcoteandstar.co.uk.ics)                                                                   |
 | Heston Park                                      | [`hounslow.gov.uk-heston-park`](https://clusterflick.com/datasets/calendars/hounslow.gov.uk-heston-park.ics)                                                         |
+| Highgate Library                                 | [`camden.gov.uk-highgate-library`](https://clusterflick.com/datasets/calendars/camden.gov.uk-highgate-library.ics)                                                   |
 | Highgate Literary & Scientific Institution       | [`hlsi.org.uk`](https://clusterflick.com/datasets/calendars/hlsi.org.uk.ics)                                                                                         |
 | Hillside Gardens Park                            | [`hillsidegardenspark.co.uk`](https://clusterflick.com/datasets/calendars/hillsidegardenspark.co.uk.ics)                                                             |
 | HKUK Kingston Community Centre                   | [`hk.uk`](https://clusterflick.com/datasets/calendars/hk.uk.ics)                                                                                                     |
+| HopScotch Taprooms                               | [`hopscotchtap.com`](https://clusterflick.com/datasets/calendars/hopscotchtap.com.ics)                                                                               |
 | Hornsey Library                                  | [`haringey.gov.uk-hornsey-library`](https://clusterflick.com/datasets/calendars/haringey.gov.uk-hornsey-library.ics)                                                 |
 | House of Annetta                                 | [`houseofannetta.org`](https://clusterflick.com/datasets/calendars/houseofannetta.org.ics)                                                                           |
 | Hundred Years Gallery                            | [`hundredyearsgallery.co.uk`](https://clusterflick.com/datasets/calendars/hundredyearsgallery.co.uk.ics)                                                             |
@@ -334,6 +336,7 @@ linked to its calendar feed.
 | Kingston Methodist Church                        | [`kingstonmethodist.church`](https://clusterflick.com/datasets/calendars/kingstonmethodist.church.ics)                                                               |
 | Kingston Museum                                  | [`kingstonheritage.org.uk-kingston-museum`](https://clusterflick.com/datasets/calendars/kingstonheritage.org.uk-kingston-museum.ics)                                 |
 | Kingston University Town House                   | [`kingston.ac.uk-town-house`](https://clusterflick.com/datasets/calendars/kingston.ac.uk-town-house.ics)                                                             |
+| Korean Education Foundation                      | [`thekef.org.uk`](https://clusterflick.com/datasets/calendars/thekef.org.uk.ics)                                                                                     |
 | Kurdish Community Centre                         | [`facebook.com-kurdishcommunitycentre`](https://clusterflick.com/datasets/calendars/facebook.com-kurdishcommunitycentre.ics)                                         |
 | La Camionera                                     | [`lacamionera.com`](https://clusterflick.com/datasets/calendars/lacamionera.com.ics)                                                                                 |
 | Ladbroke Hall                                    | [`ladbrokehall.com`](https://clusterflick.com/datasets/calendars/ladbrokehall.com.ics)                                                                               |
@@ -362,6 +365,7 @@ linked to its calendar feed.
 | Lyric Square                                     | [`lbhf.gov.uk-lyric-square`](https://clusterflick.com/datasets/calendars/lbhf.gov.uk-lyric-square.ics)                                                               |
 | Maida Vale Library                               | [`westminster.gov.uk-maida-vale-library`](https://clusterflick.com/datasets/calendars/westminster.gov.uk-maida-vale-library.ics)                                     |
 | Marcus Garvey Library                            | [`haringey.gov.uk-marcus-garvey-library`](https://clusterflick.com/datasets/calendars/haringey.gov.uk-marcus-garvey-library.ics)                                     |
+| Mare Street Market King's Cross                  | [`marestreetmarket.com-kings-cross`](https://clusterflick.com/datasets/calendars/marestreetmarket.com-kings-cross.ics)                                               |
 | Margery Street Community Hall                    | [`margerystreetcommunityhall.com`](https://clusterflick.com/datasets/calendars/margerystreetcommunityhall.com.ics)                                                   |
 | Mason & Fifth                                    | [`mason-fifth.com-westbourne-park`](https://clusterflick.com/datasets/calendars/mason-fifth.com-westbourne-park.ics)                                                 |
 | May Fair Theatre                                 | [`themayfairhotel.co.uk`](https://clusterflick.com/datasets/calendars/themayfairhotel.co.uk.ics)                                                                     |
