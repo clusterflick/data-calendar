@@ -117,7 +117,7 @@ URL", and paste the venue calendar URL.
 
 ## Supported Venues
 
-There are currently 538 supported venues. Each venue's id is listed below,
+There are currently 540 supported venues. Each venue's id is listed below,
 linked to its calendar feed.
 
 | Venue                                            | Calendar File                                                                                                                                                        |
@@ -164,6 +164,7 @@ linked to its calendar feed.
 | Blown Away Studios                               | [`instagram.com-blown-away-studios`](https://clusterflick.com/datasets/calendars/instagram.com-blown-away-studios.ics)                                               |
 | Bojangles Brasserie                              | [`wearebojangles.com`](https://clusterflick.com/datasets/calendars/wearebojangles.com.ics)                                                                           |
 | Bonny Downs Community Association                | [`bonnydowns.org`](https://clusterflick.com/datasets/calendars/bonnydowns.org.ics)                                                                                   |
+| Boxpark Croydon                                  | [`boxpark.co.uk-croydon`](https://clusterflick.com/datasets/calendars/boxpark.co.uk-croydon.ics)                                                                     |
 | Boxpark Wembley                                  | [`boxpark.co.uk-wembley`](https://clusterflick.com/datasets/calendars/boxpark.co.uk-wembley.ics)                                                                     |
 | Brenchley Gardens Community Centre               | [`brenchleygardens.co.uk`](https://clusterflick.com/datasets/calendars/brenchleygardens.co.uk.ics)                                                                   |
 | Brixton Jamm                                     | [`brixtonjamm.org`](https://clusterflick.com/datasets/calendars/brixtonjamm.org.ics)                                                                                 |
@@ -651,6 +652,7 @@ linked to its calendar feed.
 | Watson's General Telegraph                       | [`watsonstelegraph.pub`](https://clusterflick.com/datasets/calendars/watsonstelegraph.pub.ics)                                                                       |
 | West Norwood Library & Picturehouse              | [`picturehouses.com-west-norwood`](https://clusterflick.com/datasets/calendars/picturehouses.com-west-norwood.ics)                                                   |
 | West Wimbledon Hall                              | [`westwimbledonsociety.org`](https://clusterflick.com/datasets/calendars/westwimbledonsociety.org.ics)                                                               |
+| Westbourne Grove Church                          | [`westbournegrovechurch.org`](https://clusterflick.com/datasets/calendars/westbournegrovechurch.org.ics)                                                             |
 | Wheatsheaf Community Hall                        | [`wheatsheafhall.org.uk`](https://clusterflick.com/datasets/calendars/wheatsheafhall.org.uk.ics)                                                                     |
 | Whitechapel Gallery                              | [`whitechapelgallery.org`](https://clusterflick.com/datasets/calendars/whitechapelgallery.org.ics)                                                                   |
 | Whitton Library                                  | [`richmond.gov.uk-whitton-library`](https://clusterflick.com/datasets/calendars/richmond.gov.uk-whitton-library.ics)                                                 |
