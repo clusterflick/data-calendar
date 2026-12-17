@@ -117,7 +117,7 @@ URL", and paste the venue calendar URL.
 
 ## Supported Venues
 
-There are currently 540 supported venues. Each venue's id is listed below,
+There are currently 542 supported venues. Each venue's id is listed below,
 linked to its calendar feed.
 
 | Venue                                            | Calendar File                                                                                                                                                        |
@@ -501,6 +501,7 @@ linked to its calendar feed.
 | Strand Building                                  | [`kcl.ac.uk-strand`](https://clusterflick.com/datasets/calendars/kcl.ac.uk-strand.ics)                                                                               |
 | Streatham Library                                | [`lambeth.gov.uk-streatham-library`](https://clusterflick.com/datasets/calendars/lambeth.gov.uk-streatham-library.ics)                                               |
 | Strongroom Bar                                   | [`strongroombar.com`](https://clusterflick.com/datasets/calendars/strongroombar.com.ics)                                                                             |
+| Studio 004                                       | [`eventbrite.co.uk-yearnersnotfriends`](https://clusterflick.com/datasets/calendars/eventbrite.co.uk-yearnersnotfriends.ics)                                         |
 | Subtitle Cinema                                  | [`scarlettmalone.com-subtitlecinema`](https://clusterflick.com/datasets/calendars/scarlettmalone.com-subtitlecinema.ics)                                             |
 | Swiss Cottage Library                            | [`camden.gov.uk-swiss-cottage-library`](https://clusterflick.com/datasets/calendars/camden.gov.uk-swiss-cottage-library.ics)                                         |
 | Sydenham Arts                                    | [`sydenhamarts.co.uk`](https://clusterflick.com/datasets/calendars/sydenhamarts.co.uk.ics)                                                                           |
@@ -581,6 +582,7 @@ linked to its calendar feed.
 | The Nest                                         | [`thamesmeadnow.org.uk-the-nest`](https://clusterflick.com/datasets/calendars/thamesmeadnow.org.uk-the-nest.ics)                                                     |
 | The Nickel                                       | [`thenickel.co.uk`](https://clusterflick.com/datasets/calendars/thenickel.co.uk.ics)                                                                                 |
 | The O2                                           | [`theo2.co.uk`](https://clusterflick.com/datasets/calendars/theo2.co.uk.ics)                                                                                         |
+| The Old Timber Store                             | [`wilderlightcinema.com`](https://clusterflick.com/datasets/calendars/wilderlightcinema.com.ics)                                                                     |
 | The Olympic Cinema                               | [`olympiccinema.com`](https://clusterflick.com/datasets/calendars/olympiccinema.com.ics)                                                                             |
 | The Others                                       | [`theothers.uk.com`](https://clusterflick.com/datasets/calendars/theothers.uk.com.ics)                                                                               |
 | The People's Letters Bookshop                    | [`peoplesletters.org`](https://clusterflick.com/datasets/calendars/peoplesletters.org.ics)                                                                           |
