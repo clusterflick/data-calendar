@@ -501,7 +501,6 @@ linked to its calendar feed.
 | Strand Building                                  | [`kcl.ac.uk-strand`](https://clusterflick.com/datasets/calendars/kcl.ac.uk-strand.ics)                                                                               |
 | Streatham Library                                | [`lambeth.gov.uk-streatham-library`](https://clusterflick.com/datasets/calendars/lambeth.gov.uk-streatham-library.ics)                                               |
 | Strongroom Bar                                   | [`strongroombar.com`](https://clusterflick.com/datasets/calendars/strongroombar.com.ics)                                                                             |
-| Studio 004                                       | [`eventbrite.co.uk-yearnersnotfriends`](https://clusterflick.com/datasets/calendars/eventbrite.co.uk-yearnersnotfriends.ics)                                         |
 | Subtitle Cinema                                  | [`scarlettmalone.com-subtitlecinema`](https://clusterflick.com/datasets/calendars/scarlettmalone.com-subtitlecinema.ics)                                             |
 | Swiss Cottage Library                            | [`camden.gov.uk-swiss-cottage-library`](https://clusterflick.com/datasets/calendars/camden.gov.uk-swiss-cottage-library.ics)                                         |
 | Sydenham Arts                                    | [`sydenhamarts.co.uk`](https://clusterflick.com/datasets/calendars/sydenhamarts.co.uk.ics)                                                                           |
@@ -614,6 +613,7 @@ linked to its calendar feed.
 | Theatreship                                      | [`theatreship.co.uk`](https://clusterflick.com/datasets/calendars/theatreship.co.uk.ics)                                                                             |
 | Thomas Wall Centre                               | [`thethomaswallcentre.harleystreethypnosis.co.uk`](https://clusterflick.com/datasets/calendars/thethomaswallcentre.harleystreethypnosis.co.uk.ics)                   |
 | Thornbury Playing Fields                         | [`hounslow.gov.uk-thornbury-playing-fields`](https://clusterflick.com/datasets/calendars/hounslow.gov.uk-thornbury-playing-fields.ics)                               |
+| Time & Space                                     | [`timeand-space.co`](https://clusterflick.com/datasets/calendars/timeand-space.co.ics)                                                                               |
 | Tooting Bec Lido                                 | [`placesleisure.org-tooting-bec-lido`](https://clusterflick.com/datasets/calendars/placesleisure.org-tooting-bec-lido.ics)                                           |
 | Tower Bridge Collective                          | [`towerbridgecollective.co.uk`](https://clusterflick.com/datasets/calendars/towerbridgecollective.co.uk.ics)                                                         |
 | Triangle LGBTQ+ Cultural Centre                  | [`triangledeptford.org`](https://clusterflick.com/datasets/calendars/triangledeptford.org.ics)                                                                       |
