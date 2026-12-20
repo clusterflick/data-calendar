@@ -117,7 +117,7 @@ URL", and paste the venue calendar URL.
 
 ## Supported Venues
 
-There are currently 542 supported venues. Each venue's id is listed below,
+There are currently 543 supported venues. Each venue's id is listed below,
 linked to its calendar feed.
 
 | Venue                                            | Calendar File                                                                                                                                                        |
@@ -441,6 +441,7 @@ linked to its calendar feed.
 | Prince Charles Cinema                            | [`princecharlescinema.com`](https://clusterflick.com/datasets/calendars/princecharlescinema.com.ics)                                                                 |
 | Prince of Peckham                                | [`princeofpeckham.co.uk`](https://clusterflick.com/datasets/calendars/princeofpeckham.co.uk.ics)                                                                     |
 | Proposition Bethnal Green                        | [`propositionstudios.com`](https://clusterflick.com/datasets/calendars/propositionstudios.com.ics)                                                                   |
+| Pushkin House                                    | [`pushkinhouse.org`](https://clusterflick.com/datasets/calendars/pushkinhouse.org.ics)                                                                               |
 | RAF Museum                                       | [`rafmuseum.org.uk-london`](https://clusterflick.com/datasets/calendars/rafmuseum.org.uk-london.ics)                                                                 |
 | Raleigh Chapel                                   | [`raleighchapel.org`](https://clusterflick.com/datasets/calendars/raleighchapel.org.ics)                                                                             |
 | Raynes Park Community Church                     | [`salvationarmy.org.uk-raynes-park`](https://clusterflick.com/datasets/calendars/salvationarmy.org.uk-raynes-park.ics)                                               |
