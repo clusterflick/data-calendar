@@ -117,7 +117,7 @@ URL", and paste the venue calendar URL.
 
 ## Supported Venues
 
-There are currently 544 supported venues. Each venue's id is listed below,
+There are currently 545 supported venues. Each venue's id is listed below,
 linked to its calendar feed.
 
 | Venue                                            | Calendar File                                                                                                                                                        |
@@ -492,6 +492,7 @@ linked to its calendar feed.
 | St Leonard's Church Hall                         | [`stleonard-streatham.org.uk`](https://clusterflick.com/datasets/calendars/stleonard-streatham.org.uk.ics)                                                           |
 | St Mary's Barnes                                 | [`stmarybarnes.org`](https://clusterflick.com/datasets/calendars/stmarybarnes.org.ics)                                                                               |
 | St Mary's Church Walthamstow                     | [`stmaryswalthamstow.org`](https://clusterflick.com/datasets/calendars/stmaryswalthamstow.org.ics)                                                                   |
+| St Mary-at-Finchley                              | [`stmaryatfinchley.org.uk`](https://clusterflick.com/datasets/calendars/stmaryatfinchley.org.uk.ics)                                                                 |
 | St Matthew's Church                              | [`stmatthewswimbledon.org`](https://clusterflick.com/datasets/calendars/stmatthewswimbledon.org.ics)                                                                 |
 | St Matthias Church                               | [`stmchurch.co.uk`](https://clusterflick.com/datasets/calendars/stmchurch.co.uk.ics)                                                                                 |
 | St Paul's West Hackney                           | [`stpaulswesthackney.org`](https://clusterflick.com/datasets/calendars/stpaulswesthackney.org.ics)                                                                   |
