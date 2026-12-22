@@ -117,7 +117,7 @@ URL", and paste the venue calendar URL.
 
 ## Supported Venues
 
-There are currently 545 supported venues. Each venue's id is listed below,
+There are currently 551 supported venues. Each venue's id is listed below,
 linked to its calendar feed.
 
 | Venue                                            | Calendar File                                                                                                                                                        |
@@ -158,6 +158,7 @@ linked to its calendar feed.
 | Bird House Brewery                               | [`birdhousebrewing.com`](https://clusterflick.com/datasets/calendars/birdhousebrewing.com.ics)                                                                       |
 | Birkbeck Central                                 | [`bbk.ac.uk-central`](https://clusterflick.com/datasets/calendars/bbk.ac.uk-central.ics)                                                                             |
 | Birkbeck Cinema                                  | [`bbk.ac.uk-cinema`](https://clusterflick.com/datasets/calendars/bbk.ac.uk-cinema.ics)                                                                               |
+| Blinkink                                         | [`blinkink.co.uk`](https://clusterflick.com/datasets/calendars/blinkink.co.uk.ics)                                                                                   |
 | BLOC Cinema                                      | [`qmul.ac.uk-bloc`](https://clusterflick.com/datasets/calendars/qmul.ac.uk-bloc.ics)                                                                                 |
 | Blondies Brewery                                 | [`blondiesbar.co.uk-taproom`](https://clusterflick.com/datasets/calendars/blondiesbar.co.uk-taproom.ics)                                                             |
 | Bloomsbury Central Baptist Church                | [`bloomsbury.org.uk`](https://clusterflick.com/datasets/calendars/bloomsbury.org.uk.ics)                                                                             |
@@ -418,6 +419,9 @@ linked to its calendar feed.
 | Osterley Park and House                          | [`nationaltrust.org.uk-osterley-park-and-house`](https://clusterflick.com/datasets/calendars/nationaltrust.org.uk-osterley-park-and-house.ics)                       |
 | Otter Chaos                                      | [`otterchaos.co.uk`](https://clusterflick.com/datasets/calendars/otterchaos.co.uk.ics)                                                                               |
 | Oxford House                                     | [`oxfordhouse.org.uk`](https://clusterflick.com/datasets/calendars/oxfordhouse.org.uk.ics)                                                                           |
+| Padel Social Club Earls Court                    | [`padelsocial.club-earls-court`](https://clusterflick.com/datasets/calendars/padelsocial.club-earls-court.ics)                                                       |
+| Padel Social Club Paddington                     | [`padelsocial.club-paddington`](https://clusterflick.com/datasets/calendars/padelsocial.club-paddington.ics)                                                         |
+| Padel Social Club The O2                         | [`padelsocial.club-the-o2`](https://clusterflick.com/datasets/calendars/padelsocial.club-the-o2.ics)                                                                 |
 | Palestine House                                  | [`palestinehouse.org`](https://clusterflick.com/datasets/calendars/palestinehouse.org.ics)                                                                           |
 | Parkside Community Centre                        | [`parksideca.org.uk`](https://clusterflick.com/datasets/calendars/parksideca.org.uk.ics)                                                                             |
 | Parlour                                          | [`parlourkensal.com`](https://clusterflick.com/datasets/calendars/parlourkensal.com.ics)                                                                             |
@@ -452,6 +456,7 @@ linked to its calendar feed.
 | Regent Street Cinema                             | [`regentstreetcinema.com`](https://clusterflick.com/datasets/calendars/regentstreetcinema.com.ics)                                                                   |
 | Rhizomatic!                                      | [`instagram.com-rhizomatic.ldn`](https://clusterflick.com/datasets/calendars/instagram.com-rhizomatic.ldn.ics)                                                       |
 | Rich Mix                                         | [`richmix.org.uk`](https://clusterflick.com/datasets/calendars/richmix.org.uk.ics)                                                                                   |
+| Ridley Road Market Bar                           | [`ridleyroadmarketbar.com`](https://clusterflick.com/datasets/calendars/ridleyroadmarketbar.com.ics)                                                                 |
 | Ridley Road Social Club                          | [`instagram.com-ridleyroadsocialclub`](https://clusterflick.com/datasets/calendars/instagram.com-ridleyroadsocialclub.ics)                                           |
 | Rio Cinema                                       | [`riocinema.org.uk`](https://clusterflick.com/datasets/calendars/riocinema.org.uk.ics)                                                                               |
 | Riverside Studios                                | [`riversidestudios.co.uk`](https://clusterflick.com/datasets/calendars/riversidestudios.co.uk.ics)                                                                   |
@@ -567,6 +572,7 @@ linked to its calendar feed.
 | The Hen & Chickens Theatre Bar                   | [`thehenandchickenstheatrebar.co.uk`](https://clusterflick.com/datasets/calendars/thehenandchickenstheatrebar.co.uk.ics)                                             |
 | The Horse Hospital                               | [`thehorsehospital.com`](https://clusterflick.com/datasets/calendars/thehorsehospital.com.ics)                                                                       |
 | The Ivy House                                    | [`ivyhousenunhead.com`](https://clusterflick.com/datasets/calendars/ivyhousenunhead.com.ics)                                                                         |
+| The King's Arms Wandsworth                       | [`kingsarmswandsworth.co.uk`](https://clusterflick.com/datasets/calendars/kingsarmswandsworth.co.uk.ics)                                                             |
 | The Leather Bottle                               | [`greeneking.co.uk-leather-bottle`](https://clusterflick.com/datasets/calendars/greeneking.co.uk-leather-bottle.ics)                                                 |
 | The Lexi Cinema                                  | [`thelexicinema.co.uk`](https://clusterflick.com/datasets/calendars/thelexicinema.co.uk.ics)                                                                         |
 | The Leyton Engineer                              | [`theleytonengineer.co.uk`](https://clusterflick.com/datasets/calendars/theleytonengineer.co.uk.ics)                                                                 |
