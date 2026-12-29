@@ -117,7 +117,7 @@ URL", and paste the venue calendar URL.
 
 ## Supported Venues
 
-There are currently 551 supported venues. Each venue's id is listed below,
+There are currently 553 supported venues. Each venue's id is listed below,
 linked to its calendar feed.
 
 | Venue                                            | Calendar File                                                                                                                                                        |
@@ -144,6 +144,7 @@ linked to its calendar feed.
 | Austrian Cultural Forum London                   | [`acflondon.org`](https://clusterflick.com/datasets/calendars/acflondon.org.ics)                                                                                     |
 | Autumn Three                                     | [`instagram.com-autumnthree_`](https://clusterflick.com/datasets/calendars/instagram.com-autumnthree_.ics)                                                           |
 | Backyard Cinema                                  | [`backyardcinema.co.uk`](https://clusterflick.com/datasets/calendars/backyardcinema.co.uk.ics)                                                                       |
+| Barking Riverside Visitor Centre                 | [`barkingriverside.london-visitor-centre`](https://clusterflick.com/datasets/calendars/barkingriverside.london-visitor-centre.ics)                                   |
 | Batch & Co. Coffee                               | [`powku1.wixsite.com-batchandco`](https://clusterflick.com/datasets/calendars/powku1.wixsite.com-batchandco.ics)                                                     |
 | Beer Merchants Tap                               | [`beermerchantstap.com`](https://clusterflick.com/datasets/calendars/beermerchantstap.com.ics)                                                                       |
 | Bernie Grant Arts Centre                         | [`berniegrantcentre.co.uk`](https://clusterflick.com/datasets/calendars/berniegrantcentre.co.uk.ics)                                                                 |
@@ -242,6 +243,7 @@ linked to its calendar feed.
 | Eat the Sunshine . Down the Sun                  | [`instagram.com-etsdts_`](https://clusterflick.com/datasets/calendars/instagram.com-etsdts_.ics)                                                                     |
 | EbonyLife Place London                           | [`ebonylifeplacelondon.com`](https://clusterflick.com/datasets/calendars/ebonylifeplacelondon.com.ics)                                                               |
 | Edami                                            | [`instagram.com-edamibakery`](https://clusterflick.com/datasets/calendars/instagram.com-edamibakery.ics)                                                             |
+| Effra Social                                     | [`effrasocial.co.uk`](https://clusterflick.com/datasets/calendars/effrasocial.co.uk.ics)                                                                             |
 | El Chico's                                       | [`elchicos.co.uk`](https://clusterflick.com/datasets/calendars/elchicos.co.uk.ics)                                                                                   |
 | Electric Cinema Portobello                       | [`electriccinema.co.uk-portobello`](https://clusterflick.com/datasets/calendars/electriccinema.co.uk-portobello.ics)                                                 |
 | Electric Cinema White City                       | [`electriccinema.co.uk-white-city`](https://clusterflick.com/datasets/calendars/electriccinema.co.uk-white-city.ics)                                                 |
