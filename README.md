@@ -117,7 +117,7 @@ URL", and paste the venue calendar URL.
 
 ## Supported Venues
 
-There are currently 553 supported venues. Each venue's id is listed below,
+There are currently 556 supported venues. Each venue's id is listed below,
 linked to its calendar feed.
 
 | Venue                                            | Calendar File                                                                                                                                                        |
@@ -483,6 +483,7 @@ linked to its calendar feed.
 | Shoreditch Library                               | [`hackney.gov.uk-shoreditch-library`](https://clusterflick.com/datasets/calendars/hackney.gov.uk-shoreditch-library.ics)                                             |
 | Signature Brewery                                | [`signaturebrew.co.uk-blackhorseroad`](https://clusterflick.com/datasets/calendars/signaturebrew.co.uk-blackhorseroad.ics)                                           |
 | Siobhan Davies Studios                           | [`siobhandavies.com`](https://clusterflick.com/datasets/calendars/siobhandavies.com.ics)                                                                             |
+| SLATE Workspace                                  | [`slateworks.co.uk`](https://clusterflick.com/datasets/calendars/slateworks.co.uk.ics)                                                                               |
 | SOAS University of London                        | [`soas.ac.uk`](https://clusterflick.com/datasets/calendars/soas.ac.uk.ics)                                                                                           |
 | Somerset House                                   | [`somersethouse.org.uk`](https://clusterflick.com/datasets/calendars/somersethouse.org.uk.ics)                                                                       |
 | South London Gallery                             | [`southlondongallery.org`](https://clusterflick.com/datasets/calendars/southlondongallery.org.ics)                                                                   |
@@ -510,6 +511,7 @@ linked to its calendar feed.
 | Strand Building                                  | [`kcl.ac.uk-strand`](https://clusterflick.com/datasets/calendars/kcl.ac.uk-strand.ics)                                                                               |
 | Streatham Library                                | [`lambeth.gov.uk-streatham-library`](https://clusterflick.com/datasets/calendars/lambeth.gov.uk-streatham-library.ics)                                               |
 | Strongroom Bar                                   | [`strongroombar.com`](https://clusterflick.com/datasets/calendars/strongroombar.com.ics)                                                                             |
+| Studio Voltaire                                  | [`studiovoltaire.org`](https://clusterflick.com/datasets/calendars/studiovoltaire.org.ics)                                                                           |
 | Subtitle Cinema                                  | [`scarlettmalone.com-subtitlecinema`](https://clusterflick.com/datasets/calendars/scarlettmalone.com-subtitlecinema.ics)                                             |
 | Swiss Cottage Library                            | [`camden.gov.uk-swiss-cottage-library`](https://clusterflick.com/datasets/calendars/camden.gov.uk-swiss-cottage-library.ics)                                         |
 | Sydenham Arts                                    | [`sydenhamarts.co.uk`](https://clusterflick.com/datasets/calendars/sydenhamarts.co.uk.ics)                                                                           |
@@ -526,6 +528,7 @@ linked to its calendar feed.
 | The Bear Church                                  | [`thebear.tv`](https://clusterflick.com/datasets/calendars/thebear.tv.ics)                                                                                           |
 | The Bedford                                      | [`thebedford.com`](https://clusterflick.com/datasets/calendars/thebedford.com.ics)                                                                                   |
 | The Beehive Pub                                  | [`beehiven17.com`](https://clusterflick.com/datasets/calendars/beehiven17.com.ics)                                                                                   |
+| The Bell                                         | [`thebellpub.co.uk`](https://clusterflick.com/datasets/calendars/thebellpub.co.uk.ics)                                                                               |
 | The Bill Murray                                  | [`angelcomedy.co.uk-bill-murray`](https://clusterflick.com/datasets/calendars/angelcomedy.co.uk-bill-murray.ics)                                                     |
 | The Black Cultural Centre Islington              | [`islington.gov.uk-black-cultural-centre`](https://clusterflick.com/datasets/calendars/islington.gov.uk-black-cultural-centre.ics)                                   |
 | The Black Eel                                    | [`theblackeel.uk`](https://clusterflick.com/datasets/calendars/theblackeel.uk.ics)                                                                                   |
